@@ -1,0 +1,3 @@
+e2a9f62bb80f6b5d09ec2da4c9c1cd895d4e083bc5d0ec13471858703ba92798 *thich-gateway-tv-v0.1.3-arm64-v8a.apk
+e2a9f62bb80f6b5d09ec2da4c9c1cd895d4e083bc5d0ec13471858703ba92798 *thich-gateway-tv-v0.1.3-armeabi-v7a.apk
+e2a9f62bb80f6b5d09ec2da4c9c1cd895d4e083bc5d0ec13471858703ba92798 *thich-gateway-tv-v0.1.3-universal.apk
